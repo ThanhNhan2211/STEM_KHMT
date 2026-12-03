@@ -9,7 +9,7 @@
 
 const DEFAULT_FORM_URL =
   "https://docs.google.com/forms/d/e/1FAIpQLScSyz_KZbzu80LEwjeBmDCTa1h-Ym1UaF2gO_azjFbWMZP84A/viewform";
-const DEFAULT_ADMIN_PASSWORD = "khmt2026";
+const DEFAULT_ADMIN_PASSWORD = "cntt";
 const KV_KEY = "active_form_url";
 
 function jsonResponse(obj, status = 200, extraHeaders = {}) {

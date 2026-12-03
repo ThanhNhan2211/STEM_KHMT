@@ -88,7 +88,7 @@ window.STEM_CONFIG = {
   SOCRATIC_AI_URL: "http://localhost:8501",
 
   // 5. Mật khẩu mở bảng Cấu hình nhanh cho Giảng viên / CTV ngay trên giao diện Web Hub
-  ADMIN_PASSWORD: "khmt2026",
+  ADMIN_PASSWORD: "cntt",
 
   // 6. Thông tin liên hệ hiển thị ở Footer & Poster/Standee in ấn
   CONTACT_LINES: [

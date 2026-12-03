@@ -1033,7 +1033,7 @@
 
     function attemptLogin() {
       var cfg = getConfig();
-      if (passInp.value.trim() === (cfg.ADMIN_PASSWORD || "khmt2026")) {
+      if (passInp.value.trim() === (cfg.ADMIN_PASSWORD || "cntt")) {
         authBox.style.display = "none";
         panelBox.style.display = "block";
         refreshStats();
@@ -1106,7 +1106,7 @@
         headers: { "Content-Type": "application/json;charset=UTF-8" },
         body: JSON.stringify({
           url: rawUrl,
-          password: passInp.value.trim() || (cfg.ADMIN_PASSWORD || "khmt2026")
+          password: passInp.value.trim() || (cfg.ADMIN_PASSWORD || "cntt")
         })
       })
         .then(function (r) {
