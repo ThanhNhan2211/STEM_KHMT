@@ -403,9 +403,6 @@
     var result = { top: top, second: second, pct: matchPct, ranked: ranked };
     qState.lastResult = result;
 
-    var cfg = (global.StemApp && global.StemApp.getConfig) ? global.StemApp.getConfig() : (global.STEM_CONFIG || {});
-    var driveUrl = cfg.DRIVE_RESOURCE_URL || "#";
-
     root.innerHTML =
       '<div class="quiz-result-grid">' +
         '<div class="profile-card-result">' +
@@ -430,15 +427,10 @@
         '</div>' +
 
         '<div class="card">' +
-          '<h3 class="card-title">🎓 Lộ trình Chuẩn bị từ THPT &amp; Nhận Tài liệu Ngành</h3>' +
+          '<h3 class="card-title">🎓 Lộ trình Chuẩn bị từ THPT</h3>' +
           '<ul style="padding-left:20px;margin:0 0 16px;color:#334155;">' +
             top.prep.map(function (p) { return '<li style="margin-bottom:6px;">' + p + '</li>'; }).join("") +
           '</ul>' +
-          '<div style="padding:14px;border-radius:14px;background:#f0f9ff;border:1px solid #bae6fd;margin-bottom:14px;">' +
-            '<div style="font-weight:800;color:#002b55;margin-bottom:6px;">📂 Tài liệu Giới thiệu 6 ngành Khoa CNTT – NTTU</div>' +
-            '<p style="margin:0 0 10px;font-size:0.88rem;color:#475569;">Xem chi tiết chương trình đào tạo, học bổng và cơ hội việc làm của 6 ngành trên Google Drive:</p>' +
-            '<a href="' + driveUrl + '" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Mở kho tài liệu trên Drive →</a>' +
-          '</div>' +
           '<div id="qz-result-form-host"></div>' +
         '</div>' +
       '</div>';

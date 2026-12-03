@@ -1,4 +1,4 @@
-const CACHE_NAME = "stem-cntt-nttu-v2";
+const CACHE_NAME = "stem-cntt-nttu-v3";
 const CORE_ASSETS = [
   "./",
   "./index.html",
