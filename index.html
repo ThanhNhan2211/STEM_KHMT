@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#002b55">
+  <title>Trạm Giải Mã Tương Lai Số — Khoa học Máy tính NTTU</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="assets/logo_khoa_cntt.png">
+  <link rel="apple-touch-icon" href="assets/logo_khoa_cntt.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-logos" aria-label="Logo Trường Đại học Nguyễn Tất Thành và Khoa Công nghệ Thông tin">
+          <span class="brand-logo-pill brand-logo-nttu">
+            <img src="assets/logo_nttu.svg" alt="Trường Đại học Nguyễn Tất Thành">
+          </span>
+          <span class="brand-logo-pill brand-logo-cntt">
+            <img src="assets/logo_khoa_cntt.png" alt="Khoa Công nghệ Thông tin - NTTU">
+          </span>
+        </div>
+        <div class="brand-text">
+          <h1>TRẠM GIẢI MÃ TƯƠNG LAI SỐ — NGÀY HỘI STEM</h1>
+          <p>Bộ môn Khoa học Máy tính • Khoa Công nghệ Thông tin • ĐH Nguyễn Tất Thành</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button type="button" id="btn-open-register" class="btn btn-gold btn-sm">🎁 Đăng ký Tuyển sinh</button>
+        <button type="button" id="btn-open-admin" class="btn-ghost">⚙️ Cấu hình GV</button>
+      </div>
+    </div>
+    <nav class="nav-bar" aria-label="Điều hướng chính">
+      <div class="nav-inner">
+        <button type="button" class="nav-tab active" data-tab="quiz">🧭 Em hợp ngành nào?</button>
+        <button type="button" class="nav-tab" data-tab="games">🎁 Đố vui Có thưởng</button>
+        <button type="button" class="nav-tab" data-tab="demos">💻 Demo Tìm hiểu thêm</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main-container">
+    <div id="network-status-bar" class="network-status-bar" style="display:none;" role="status" aria-live="polite"></div>
+    <!-- TAB 1: GAME 1 - EM HỢP NGÀNH NÀO? -->
+    <section id="panel-quiz" class="tab-panel active">
+      <div class="hero-banner">
+        <div>
+          <h2>🧭 Game 1: “Em hợp ngành nào?” — Trắc nghiệm Hướng nghiệp CNTT</h2>
+          <p>Chỉ 10 câu hỏi tình huống (~90 giây) giúp em khám phá thế mạnh bản thân trong 6 ngành Khoa CNTT – NTTU, tải Thẻ Hồ sơ PNG và gửi thông tin nhận quà &amp; tư vấn tuyển sinh!</p>
+        </div>
+        <span class="pill pill-emerald" style="font-size:0.9rem;">🎁 Mini-game nhận quà #1</span>
+      </div>
+
+      <div id="quiz-stage" class="card"></div>
+    </section>
+
+    <!-- TAB 2: GAME 2 - ĐỐ VUI CÓ THƯỞNG (PHÁ KHÓA MẬT THƯ) -->
+    <section id="panel-games" class="tab-panel">
+      <div class="hero-banner">
+        <div>
+          <h2>🎁 Game 2: Đố vui Có thưởng — Phá khóa Mật thư Nhận quà!</h2>
+          <p>Đọc câu đố gợi ý, phá khóa mật thư chỉ trong 3 bước (không cần đoán mò) để ghi danh Bảng Vàng Top 10 và gửi thông tin nhận quà &amp; tư vấn 6 ngành Khoa CNTT!</p>
+        </div>
+        <span class="pill pill-gold" style="font-size:0.9rem;">🎁 Mini-game nhận quà #2</span>
+      </div>
+
+      <div class="grid-sidebar">
+        <div id="game-stage" class="card"></div>
+        <aside class="card">
+          <h3 class="card-title">🏆 Bảng Vàng Top 10 Hôm Nay</h3>
+          <p style="margin:0 0 10px;font-size:0.84rem;color:#64748b;">Hoàn thành Đố vui Có thưởng để ghi danh và nhận quà tại quầy!</p>
+          <ul id="game-leaderboard-list" class="leaderboard-list"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TAB 3: DEMO TÌM HIỂU THÊM (KHÔNG THU THẬP THÔNG TIN / KHÔNG NHẬN QUÀ) -->
+    <section id="panel-demos" class="tab-panel">
+      <div class="hero-banner">
+        <div>
+          <h2>💻 Khu Demo CNTT &amp; AI — Tìm hiểu thêm</h2>
+          <p>Khu vực trải nghiệm công nghệ thực tế để các bạn tìm hiểu thêm về Thị giác máy tính Webcam và Thuật toán tìm đường A*. (Chỉ dùng để tham quan, tìm hiểu thêm — không tính điểm nhận quà và không thu thập thông tin).</p>
+        </div>
+        <span class="pill" style="background:rgba(0,212,255,0.2);color:#e0f2fe;font-size:0.9rem;">🔍 Demo tìm hiểu thêm</span>
+      </div>
+
+      <div class="subnav">
+        <button type="button" class="subnav-btn active" data-demo-tab="cv">👁️ 1. Thị giác Máy tính Webcam</button>
+        <button type="button" class="subnav-btn" data-demo-tab="path">🧭 2. AI Tìm đường (BFS / A*)</button>
+      </div>
+
+      <div id="demo-stage" class="card"></div>
+    </section>
+  </main>
+
+  <!-- MODAL CẤU HÌNH GIẢNG VIÊN -->
+  <div id="admin-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+        <h3 style="margin:0;color:#002b55;">⚙️ Cấu hình Giảng viên</h3>
+        <button type="button" id="btn-close-admin" class="btn btn-sm btn-outline">✕ Đóng</button>
+      </div>
+
+      <div id="admin-auth-box">
+        <p style="font-size:0.9rem;color:#475569;margin-top:0;">Nhập mật khẩu quản trị (mặc định trong <code>config.js</code> ):</p>
+        <div style="display:flex;gap:8px;">
+          <input type="password" id="admin-pass-input" class="form-input" placeholder="Nhập mật khẩu...">
+          <button type="button" id="admin-login-btn" class="btn btn-primary">Mở khóa</button>
+        </div>
+      </div>
+
+      <div id="admin-panel-box" style="display:none;">
+        <div id="admin-stats-text" class="pill" style="margin-bottom:14px;"></div>
+
+        <div style="display:grid;gap:8px;">
+          <label for="cfg-gform-url" style="font-size:0.86rem;font-weight:700;color:#002b55;">📋 Link Form thu thập thông tin (Google Form):</label>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <input type="url" id="cfg-gform-url" class="form-input" style="flex:1;min-width:200px;" placeholder="Dán link Google Form mới rồi nhấn Enter hoặc nút Lưu...">
+            <button type="button" id="cfg-save-gform-btn" class="btn btn-primary btn-sm">💾 Lưu</button>
+          </div>
+          <div id="admin-gform-save-msg" style="font-size:0.84rem;font-weight:700;"></div>
+        </div>
+
+        <hr style="border:none;border-top:1px solid #e2e8f0;margin:14px 0;">
+
+        <div style="display:grid;gap:8px;">
+          <div style="font-size:0.86rem;font-weight:700;color:#002b55;">☁️ Đồng bộ hồ sơ lưu ngoại tuyến:</div>
+          <div>
+            <button type="button" id="btn-sync-offline-gform" class="btn btn-emerald btn-sm">☁️ Đồng bộ Hồ sơ Offline lên Google Form</button>
+          </div>
+          <div id="admin-offline-sync-msg" style="font-size:0.84rem;font-weight:700;"></div>
+        </div>
+
+        <!-- Ẩn các tính năng mở rộng khác theo yêu cầu -->
+        <div id="admin-extra-hidden" style="display:none;">
+          <input type="url" id="cfg-drive-url" class="form-input">
+          <input type="url" id="cfg-webhook-url" class="form-input">
+          <button type="button" id="cfg-save-btn">💾 Áp dụng cấu hình ngay</button>
+          <button type="button" id="btn-test-webhook">🧪 Gửi thử 1 dòng về Google Sheets</button>
+          <button type="button" id="cfg-reset-override">↩️ Dùng lại config.js</button>
+          <button type="button" id="btn-export-leads-csv">⬇️ Xuất CSV Tuyển sinh</button>
+          <button type="button" id="btn-export-quiz-csv">⬇️ Xuất CSV Quiz Hướng nghiệp</button>
+          <button type="button" id="btn-export-game-csv">⬇️ Xuất CSV Bảng Xếp Hạng</button>
+          <button type="button" id="btn-clear-local-data">🗑️ Xóa dữ liệu máy</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL ĐĂNG KÝ THÔNG TIN TUYỂN SINH -->
+  <div id="register-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <h3 style="margin:0;color:#002b55;">🎁 Đăng ký Tư vấn Tuyển sinh — Khoa CNTT (NTTU)</h3>
+        <button type="button" id="btn-close-register" class="btn btn-sm btn-outline">✕ Đóng</button>
+      </div>
+      <div id="register-modal-form-host"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div id="footer-contacts"></div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="js/games.js"></script>
+  <script src="js/demos.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

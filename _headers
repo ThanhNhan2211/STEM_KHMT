@@ -1,0 +1,21 @@
+# Cloudflare Pages Headers - STEM CNTT NTTU
+/index.html
+  Cache-Control: no-cache
+
+/sw.js
+  Cache-Control: no-cache
+  Content-Type: application/javascript; charset=utf-8
+
+/manifest.webmanifest
+  Content-Type: application/manifest+json; charset=utf-8
+
+/*.mjs
+  Content-Type: application/javascript; charset=utf-8
+
+/*.wasm
+  Content-Type: application/wasm
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.task
+  Content-Type: application/octet-stream
+  Cache-Control: public, max-age=31536000, immutable

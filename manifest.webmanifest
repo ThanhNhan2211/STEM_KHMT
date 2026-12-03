@@ -1,0 +1,18 @@
+{
+  "name": "Trạm STEM CNTT — ĐH Nguyễn Tất Thành",
+  "short_name": "STEM CNTT",
+  "description": "Trò chơi Em hợp ngành nào?, Đố vui Có thưởng & Demo AI — Khoa CNTT ĐH Nguyễn Tất Thành",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#002b55",
+  "icons": [
+    {
+      "src": "assets/logo_khoa_cntt.png",
+      "sizes": "263x256",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
